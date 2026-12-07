@@ -39,7 +39,7 @@ data = [{
         'size': 5,
         'color'; brightness,
         'colorscale': 'Reds',
-        'colorbar: {'title': 'Brightness'},
+        'colorbar': {'title': 'Brightness'},
     },
 }]
 
