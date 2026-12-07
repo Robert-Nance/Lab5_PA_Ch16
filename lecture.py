@@ -1,6 +1,6 @@
 import csv
 import plotly.express as ex
-from plotly.graph_objs import Figure, Scattergeo
+from plotly.graph_objs import Layout, Scattergeo
 from plotly import offline
 
 lons, lats = [], []
@@ -11,7 +11,7 @@ filename = 'world_fires_1_day.csv'
 with open(filename, encoding='utf-8') as f:
     reader = csv.DictReader(f)
 
-    for row in reader, row in enumerate(reader):
+    for row_number, row in enumerate(reader):
         if row_number >= 1000:
             break
 
