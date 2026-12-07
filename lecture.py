@@ -29,3 +29,17 @@ with open(filename, encoding='utf-8') as f:
             lats.append(lat)
             brightness.append(bright)
             texts.append(date)
+
+data = [{
+    'type': 'scattergeo',
+    'lon': lons,
+    'lat': lats,
+    'text': texts,
+    'marker': {
+        'size': 5,
+        'color'; brightness,
+        'colorscale': 'Reds',
+        'colorbar: {'title': 'Brightness'},
+    },
+}]
+
