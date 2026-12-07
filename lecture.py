@@ -37,7 +37,7 @@ data = [{
     'text': texts,
     'marker': {
         'size': 5,
-        'color'; brightness,
+        'color': brightness,
         'colorscale': 'Reds',
         'colorbar': {'title': 'Brightness'},
     },
